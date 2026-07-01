@@ -1,0 +1,13 @@
+{
+  "info": {"name": "Fuel Route Optimization API", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"},
+  "item": [{
+    "name": "Optimize Route",
+    "request": {
+      "method": "POST",
+      "header": [{"key": "Content-Type", "value": "application/json"}],
+      "url": {"raw": "{{baseUrl}}/api/routes/optimize", "host": ["{{baseUrl}}"], "path": ["api", "routes", "optimize"]},
+      "body": {"mode": "raw", "raw": "{\n  \"start\": \"Dallas, TX\",\n  \"destination\": \"Chicago, IL\"\n}"}
+    }
+  }],
+  "variable": [{"key": "baseUrl", "value": "http://localhost:8000"}]
+}
